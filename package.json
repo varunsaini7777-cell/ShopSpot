@@ -1,0 +1,10 @@
+{
+  "name": "ecommerce-mern-ts",
+  "private": true,
+  "scripts": {
+    "setup": "npm ci --prefix server && npm ci --prefix client",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "test": "npm test --prefix server && node --experimental-strip-types client/test/cart.test.mjs",
+    "dev": "node scripts/dev.cjs"
+  }
+}
